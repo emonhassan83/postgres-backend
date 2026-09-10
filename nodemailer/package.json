@@ -8,9 +8,9 @@
   "main": "./dist/index.js",
   "packageManager": "pnpm@9.15.4",
   "scripts": {
-    "build": "tsc --project tsconfig.json && tsc-alias --project tsconfig.json",
-    "start": "node ./dist/index.js",
-    "dev": "nodemon",
+    "build": "node init && tsc --project tsconfig.json && tsc-alias --project tsconfig.json",
+    "start": "node init && node ./dist/index.js",
+    "dev": "node init && nodemon",
     "format": "prettier --write \"src/**/*.ts\"",
     "lint": "eslint \"src/**/*.{ts,js}\" --quiet"
   },
