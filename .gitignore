@@ -6,3 +6,4 @@ server/.env
 worker/.env
 corn/.env
 node_modules
+config.bat
